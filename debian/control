@@ -1,5 +1,5 @@
 Source: python-google-resumable-media
-Section: unknown
+Section: python
 Priority: optional
 Maintainer: Pexip AS <packaging@pexip.com>
 Rules-Requires-Root: no
@@ -8,8 +8,12 @@ Build-Depends:
  dh-sequence-python3,
  python3-setuptools,
  python3-all,
+ python3-aiohttp,
+ python3-google-auth,
+ python3-google-crc32c,
+ python3-requests,
 Standards-Version: 4.7.2
-Homepage: <insert the upstream URL, if relevant>
+Homepage: https://github.com/googleapis/google-resumable-media-python
 Vcs-Browser: https://github.com/pexip/os-python-google-resumable-media
 Vcs-Git: https://github.com/pexip/os-python-google-resumable-media.git
 
@@ -18,10 +22,6 @@ Architecture: all
 Depends:
  ${python3:Depends},
  ${misc:Depends},
-Suggests:
- python-python-google-resumable-media-doc,
-Description: <insert up to 60 chars description> (Python 3)
- <Insert long description, indented with spaces.>
- .
+Description: Utilities for Google Media Downloads and Resumable Uploads
  This package installs the library for Python 3.
 
