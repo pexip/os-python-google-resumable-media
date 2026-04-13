@@ -1,0 +1,5 @@
+python-google-resumable-media (2.8.0-0+pexip24u1) pexip; urgency=medium
+
+  * Prepare Pexip Packaging
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Mon, 13 Apr 2026 14:00:25 +0000
